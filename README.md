@@ -19,6 +19,6 @@ The notebook scales percentage indicators, retains three principal components (a
 
 - Open the [notebook](data_projection.ipynb) for the PCA biplot, t-SNE projection and cluster profiles. It also documents how 2011 counts are apportioned when neighbourhood boundaries split or merge.
 - Use the [CSV](census_data_final.csv) to filter by local authority, compare year-specific indicators or inspect the cluster assignments and projection coordinates.
-- The [Tableau workbook](tableau/census-neighbourhoods.twbx) packages the same CSV with a blank worksheet. The completed visualisations are in the notebook.
+- The [Tableau workbook](tableau/census-neighbourhoods.twbx) contains five interactive dashboards, with maps that drill down from region to local authority and neighbourhood.
 
 To rebuild the export, run the notebook from the repository root with the eight source census tables and the MSOA geography lookup under `tables/`. The input cells give the exact filenames. These raw tables need to be supplied separately. The existing export can be analysed directly.
